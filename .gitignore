@@ -1,0 +1,25 @@
+# Node
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Tauri / Rust build artifacts
+src-tauri/target/
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
