@@ -3,6 +3,7 @@ node_modules/
 
 # Build output
 dist/
+src-tauri/target/
 
 # Logs
 npm-debug.log*
@@ -15,8 +16,6 @@ pnpm-debug.log*
 .env.*
 !.env.example
 
-# Tauri / Rust build artifacts
-src-tauri/target/
 
 # Editor/OS
 .vscode/
